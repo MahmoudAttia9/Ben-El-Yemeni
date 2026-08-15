@@ -1,0 +1,531 @@
+{
+  "metadata": {
+    "source": "Uploaded photos of the printed coffee menu",
+    "currency": "EGP",
+    "language": "Arabic",
+    "price_accuracy_note": "Prices were transcribed directly from the photos. Where the photo is visibly unclear, the item is flagged in verification_notes instead of inventing a price.",
+    "brand_visible_on_menu": "بن اليمني",
+    "slogan": "اصل المزاج عندنا وبس"
+  },
+  "brand": {
+    "name_ar": "بن اليمني",
+    "name_en": "Ben El Yemeni",
+    "slogan_ar": "اصل المزاج عندنا وبس"
+  },
+  "contact": {
+    "phone_1": "03 39 11 333",
+    "phone_2": "01020574448",
+    "facebook_qr_decoded_url": "https://www.fb.com/Yemene.coffee",
+    "social_labels_visible": [
+      "Facebook",
+      "WhatsApp"
+    ]
+  },
+  "locations_text_from_flyer": [
+    "محرم بك بجوار شركة الكهرباء - برج خليفة - الاسكندرية",
+    "سيدي جابر بشارع المشير امام فندق المدينة المنورة",
+    "فرع الرئيسي محرم بك بجوار شركة الكهرباء",
+    "فرع محطة زين العابدين برج خليفة"
+  ],
+  "menu": {
+    "hot_drinks": {
+      "section_name_ar": "هوت دريك",
+      "size_columns": {
+        "M": "medium",
+        "L": "large"
+      },
+      "items": [
+        {
+          "name_ar": "قهوة تركي",
+          "price_m": 15,
+          "price_l": 20
+        },
+        {
+          "name_ar": "قهوة (ريمي/كولومبي)",
+          "price_m": 30,
+          "price_l": 35,
+          "verification_note": "The parenthetical wording is slightly blurred in the photo; preserve the visible text as written unless the owner confirms it."
+        },
+        {
+          "name_ar": "قهوة بندق",
+          "price_m": 35,
+          "price_l": 45
+        },
+        {
+          "name_ar": "قهوة كراميل",
+          "price_m": 35,
+          "price_l": 45
+        },
+        {
+          "name_ar": "قهوة شيكولاته",
+          "price_m": 35,
+          "price_l": 45
+        },
+        {
+          "name_ar": "قهوة نوتيلا",
+          "price_m": 45,
+          "price_l": 55
+        },
+        {
+          "name_ar": "قهوة فرنساوي",
+          "price_m": 35,
+          "price_l": 45
+        },
+        {
+          "name_ar": "نسكافيه",
+          "price_m": 35,
+          "price_l": 45
+        },
+        {
+          "name_ar": "هوت شوكولت",
+          "price_m": 35,
+          "price_l": 45
+        },
+        {
+          "name_ar": "اسبرسو",
+          "price_m": 25,
+          "price_l": 30
+        },
+        {
+          "name_ar": "كابتشينو",
+          "price_m": 40,
+          "price_l": 50
+        },
+        {
+          "name_ar": "لاتيه",
+          "price_m": 35,
+          "price_l": 45
+        },
+        {
+          "name_ar": "موكا",
+          "price_m": 40,
+          "price_l": 55
+        },
+        {
+          "name_ar": "ميكاتو",
+          "price_m": 30,
+          "price_l": 35
+        },
+        {
+          "name_ar": "فلات وايت",
+          "price_m": 35,
+          "price_l": 45
+        },
+        {
+          "name_ar": "امريكان كافيه",
+          "price_m": 30,
+          "price_l": 35
+        },
+        {
+          "name_ar": "هوت سيدر",
+          "price_m": 25,
+          "price_l": 30
+        },
+        {
+          "name_ar": "قهوة سعادة",
+          "price_m": 30,
+          "price_l": 35
+        },
+        {
+          "name_ar": "سحلب",
+          "price_m": 30,
+          "price_l": 40
+        },
+        {
+          "name_ar": "شاي",
+          "price_m": 7,
+          "price_l": 12
+        },
+        {
+          "name_ar": "شاي أخضر أحمدي",
+          "price": 10
+        },
+        {
+          "name_ar": "شاي نكهات",
+          "price": 15
+        },
+        {
+          "name_ar": "نعناع ينسون",
+          "price_m": 12,
+          "price_l": 15
+        },
+        {
+          "name_ar": "أعشاب",
+          "price_m": 30,
+          "price_l": 35
+        },
+        {
+          "name_ar": "شاي بلبن",
+          "price_m": 25,
+          "price_l": 30
+        },
+        {
+          "name_ar": "شاي كرك",
+          "price_m": 25,
+          "price_l": 35
+        },
+        {
+          "name_ar": "قهوة لوتس",
+          "price_m": 45,
+          "price_l": 55
+        },
+        {
+          "name_ar": "كورتادو",
+          "price_m": 30,
+          "price_l": 35
+        }
+      ],
+      "add_on": {
+        "name_ar": "إضافة فليفر",
+        "price": 10,
+        "unit": "EGP",
+        "flavors_ar": [
+          "شيكولاتة",
+          "بندق",
+          "فانيليا",
+          "جوز الهند"
+        ]
+      }
+    },
+    "smoothies": {
+      "section_name_ar": "إسموزي",
+      "size": "L",
+      "items": [
+        {
+          "name_ar": "مانجو",
+          "price_l": 35
+        },
+        {
+          "name_ar": "فراولة",
+          "price_l": 35
+        },
+        {
+          "name_ar": "جوافة",
+          "price_l": 35
+        },
+        {
+          "name_ar": "كيوي",
+          "price_l": 35
+        },
+        {
+          "name_ar": "أناناس",
+          "price_l": 30
+        },
+        {
+          "name_ar": "بطيخ",
+          "price_l": 35
+        },
+        {
+          "name_ar": "خوخ",
+          "price_l": 30
+        },
+        {
+          "name_ar": "موز باللبن",
+          "price_l": 35
+        },
+        {
+          "name_ar": "برتقال",
+          "price_l": 35
+        },
+        {
+          "name_ar": "ليمون نعناع",
+          "price_l": 30
+        },
+        {
+          "name_ar": "توت أزرق",
+          "price_l": 30
+        },
+        {
+          "name_ar": "توت أحمر",
+          "price_l": 30
+        },
+        {
+          "name_ar": "باشن فروت",
+          "price_l": 30
+        },
+        {
+          "name_ar": "مكس توت",
+          "price_l": 30
+        }
+      ]
+    },
+    "iced_coffee": {
+      "section_name_ar": "آيس كوفي",
+      "size": "L",
+      "items": [
+        {
+          "name_ar": "لاتيه",
+          "price_l": 40
+        },
+        {
+          "name_ar": "موكا",
+          "price_l": 45
+        },
+        {
+          "name_ar": "آيس شوكلت",
+          "price_l": 35
+        },
+        {
+          "name_ar": "نسكافيه",
+          "price_l": 40
+        },
+        {
+          "name_ar": "فرابتشينو",
+          "price_l": 55
+        }
+      ],
+      "add_on": {
+        "name_ar": "إضافة آيس كريم",
+        "price": 10
+      }
+    },
+    "coffee_beans_and_powders": {
+      "section_name_ar": "بن",
+      "pack_size": "1/8",
+      "price_columns": {
+        "سادة": "plain",
+        "مدوج": "mixed/blended"
+      },
+      "items": [
+        {
+          "name_ar": "محوج",
+          "price_plain": 60,
+          "price_mixed": 70
+        },
+        {
+          "name_ar": "اسبيشيال",
+          "price_plain": 65,
+          "price_mixed": 75
+        },
+        {
+          "name_ar": "ذراع اليمني",
+          "price_plain": 75,
+          "price_mixed": 85
+        },
+        {
+          "name_ar": "درج",
+          "price_plain": 90,
+          "price_mixed": 100
+        },
+        {
+          "name_ar": "برازيلي",
+          "price_plain": 75,
+          "price_mixed": 85
+        },
+        {
+          "name_ar": "حبشي",
+          "price_plain": 75,
+          "price_mixed": 85
+        },
+        {
+          "name_ar": "كولومبي",
+          "price_plain": 125,
+          "price_mixed": 135
+        },
+        {
+          "name_ar": "يمني",
+          "price_plain": 190,
+          "price_mixed": 200
+        },
+        {
+          "name_ar": "غامق",
+          "price_plain": 80,
+          "price_mixed": 90
+        },
+        {
+          "name_ar": "اسبرسو",
+          "price_plain": 120
+        },
+        {
+          "name_ar": "قهوة ذراع",
+          "price_plain": 70
+        },
+        {
+          "name_ar": "نسكافيه",
+          "price_plain": 150
+        },
+        {
+          "name_ar": "توليفة سعادة",
+          "price_plain": 150,
+          "price_mixed": 150,
+          "age_restriction_visible": "18+"
+        },
+        {
+          "name_ar": "إضافة تحويجة",
+          "price_plain": 10,
+          "price_mixed": 20,
+          "note_visible": "طبع النكهة (النص الصغير غير واضح بالكامل)"
+        }
+      ],
+      "additional_items_visible_below": [
+        {
+          "name_ar": "الخالد",
+          "price_plain": 85,
+          "price_mixed": 95
+        },
+        {
+          "name_ar": "هندي زابنيكا",
+          "price_plain": 115,
+          "price_mixed": 125
+        },
+        {
+          "name_ar": "نسكافيه جولد",
+          "price_plain": 160
+        },
+        {
+          "name_ar": "قهوة بندق قطع",
+          "price_plain": 75
+        },
+        {
+          "name_ar": "قهوة كراميل",
+          "price_plain": 70
+        },
+        {
+          "name_ar": "قهوة شوكولاته",
+          "price_plain": 70
+        },
+        {
+          "name_ar": "هوت شوكولت",
+          "price_plain": 70
+        },
+        {
+          "name_ar": "سحلب",
+          "price_plain": 20
+        }
+      ]
+    },
+    "cocktails": {
+      "section_name_ar": "كوكتيلات",
+      "items": [
+        {
+          "name_ar": "اليمني كلاسيك",
+          "price": 45,
+          "ingredients_ar": [
+            "مانجو",
+            "زبادي",
+            "موز"
+          ]
+        },
+        {
+          "name_ar": "بانانا مانا",
+          "price": 50,
+          "ingredients_ar": [
+            "آيس مانجا",
+            "موز",
+            "فراولة"
+          ]
+        },
+        {
+          "name_ar": "رين فورست",
+          "price": 50,
+          "ingredients_ar": [
+            "مانجو",
+            "أناناس",
+            "كيوي"
+          ]
+        },
+        {
+          "name_ar": "صن شاين",
+          "price": 25,
+          "ingredients_ar": [
+            "اسبرسو",
+            "سيرب نعناع",
+            "ليمون شرائح"
+          ]
+        },
+        {
+          "name_ar": "شيري كولا",
+          "price": 25,
+          "ingredients_ar": [
+            "كولا",
+            "سيرب رمان"
+          ]
+        },
+        {
+          "name_ar": "مخيتو",
+          "price": 50,
+          "ingredients_ar": [
+            "ليمون",
+            "نعناع",
+            "كيوي"
+          ]
+        },
+        {
+          "name_ar": "باور",
+          "price": 50,
+          "age_restriction_visible": "18+",
+          "ingredients_ar": [
+            "أفوكادو",
+            "كيوي",
+            "آيس فانيليا",
+            "كريمر",
+            "عسل"
+          ],
+          "verification_note": "The small ingredient line is partially blurred; the listed ingredients follow the visible text as closely as possible."
+        },
+        {
+          "name_ar": "ميلك شيك",
+          "price": 60,
+          "ingredients_ar": [
+            "شوكولاتة",
+            "فراولة",
+            "مانجو",
+            "توت",
+            "كيوي",
+            "أوريو",
+            "جوز",
+            "أناناس",
+            "جوافة",
+            "موز",
+            "نوتيلا"
+          ]
+        }
+      ]
+    },
+    "other_featured_drinks": {
+      "items": [
+        {
+          "name_ar": "شيري كولا",
+          "price": 25,
+          "ingredients_ar": [
+            "كولا",
+            "سيرب رمان"
+          ]
+        },
+        {
+          "name_ar": "صن شاين",
+          "price": 25,
+          "ingredients_ar": [
+            "اسبرسو",
+            "سيرب نعناع",
+            "ليمون شرائح"
+          ]
+        }
+      ]
+    }
+  },
+  "design_and_branding_details_visible": {
+    "front_slogan": "اصل المزاج عندنا وبس",
+    "logo_text_visible": [
+      "بن اليمني",
+      "اليمني"
+    ],
+    "visual_theme": [
+      "coffee beans",
+      "coffee cup",
+      "coffee leaves",
+      "brown/gold branding"
+    ],
+    "social_qr_codes": {
+      "facebook": "QR present; decoded URL: https://www.fb.com/Yemene.coffee",
+      "whatsapp": "QR present; destination could not be decoded reliably from the photo"
+    }
+  },
+  "verification_notes": [
+    "The first item in the 1/8 coffee-bean section is visually obscured but appears to read 'محوج'.",
+    "The parenthetical wording for the hot-drink item priced 30/35 is blurred; it appears to be 'قهوة (ريمي/كولومبي)'.",
+    "The small ingredient text under 'باور' is partly blurred; do not silently change it without owner confirmation.",
+    "All prices are stored as numbers in EGP so an agent can render them without parsing Arabic text.",
+    "The printed menu shows M/L columns for hot drinks; the left number is L and the right number is M in the printed layout."
+  ]
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Premium digital cafe menu">
+    <meta name="theme-color" content="#3a2516">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cafe Menu</title>
+</head>
+<body>
+    <a href="#menu" class="skip-link">تخطي إلى المنيو</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb-a" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb-b" aria-hidden="true"></div>
+
+    <header class="hero" id="top">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-shade"></div>
+
+        <div class="hero-content shell">
+            <div class="brand-mark">
+                <img id="brandLogo" class="brand-logo" src="assets/images/logo.png" alt="Cafe Logo" loading="eager" decoding="async">
+            </div>
+            <p id="brandTagAr" class="tagline-ar">تجربة قهوة استثنائية</p>
+            <h1 id="brandName" class="brand-name">Café Name</h1>
+            <p id="brandTagEn" class="tagline-en">TAKE AWAY MENU</p>
+
+            <div class="meta-pill-row" id="heroMeta"></div>
+
+            <div class="hero-actions" id="heroActions"></div>
+            <a class="hero-scroll-hint" href="#menu">ابدأ تصفح المنيو</a>
+        </div>
+    </header>
+
+    <nav class="category-nav" aria-label="Menu categories">
+        <div class="shell nav-inner">
+            <button class="all-pill active" id="allCategoryBtn" type="button" aria-pressed="true">الكل</button>
+            <div class="category-track" id="categoryTrack"></div>
+        </div>
+    </nav>
+
+    <main class="shell" id="menu">
+        <section class="section-head">
+            <p class="section-kicker" id="menuKicker">CAFÉ COLLECTION</p>
+            <h2 id="menuTitle">المنيو</h2>
+            <p id="menuSubtitle">اختر من تشكيلة القهوة والمشروبات والحلويات</p>
+        </section>
+
+        <section class="menu-sections" id="menuGrid" aria-live="polite"></section>
+    </main>
+
+    <footer class="footer shell">
+        <h3 id="footerName">Cafe</h3>
+        <p id="footerAddress">Address will be loaded from JSON</p>
+        <div class="footer-links" id="footerLinks"></div>
+        <p class="dev-credit">Designed &amp; Developed by Eng. Mahmoud Attia</p>
+    </footer>
+
+    <div class="mobile-contact-dock" id="mobileContactDock" aria-label="روابط التواصل السريع">
+        <a id="dockWhats" class="dock-btn primary" href="#">WhatsApp</a>
+        <a id="dockCall" class="dock-btn" href="#">Call</a>
+        <a id="dockFacebook" class="dock-btn" href="#">Facebook</a>
+    </div>
+
+    <button class="floating-top" id="floatingTop" type="button" aria-label="Scroll to top">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
